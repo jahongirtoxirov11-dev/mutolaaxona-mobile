@@ -12,7 +12,7 @@ import 'tournament_pro.dart';
 import 'auth_page.dart';
 import 'home_page.dart';
 
-const String baseUrl = 'http://127.0.0.1:8000';
+const String baseUrl = 'https://mutolaaxona-backend.onrender.com';
 const Color kBrandOrange = Color(0xFFFF8C42);
 const Color kBrandDeepOrange = Color(0xFFE65C1C);
 
