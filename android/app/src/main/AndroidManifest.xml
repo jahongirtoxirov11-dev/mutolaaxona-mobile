@@ -7,10 +7,10 @@
     <application
         android:label="Mutolaaxona"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher">
+        android:icon="@mipmap/ic_launcher"
+        android:usesCleartextTraffic="true">
         <activity
             android:name="com.ryanheise.audioservice.AudioServiceActivity"
-
             android:exported="true"
             android:launchMode="singleTop"
             android:taskAffinity=""
@@ -36,7 +36,8 @@
         <meta-data
             android:name="flutterEmbedding"
             android:value="2" />
-                <service
+
+        <service
             android:name="com.ryanheise.audioservice.AudioService"
             android:foregroundServiceType="mediaPlayback"
             android:exported="true">
@@ -52,7 +53,6 @@
                 <action android:name="android.intent.action.MEDIA_BUTTON" />
             </intent-filter>
         </receiver>
-
     </application>
     <!-- Required to query activities that can process text, see:
          https://developer.android.com/training/package-visibility and
